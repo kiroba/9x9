@@ -1,0 +1,25 @@
+name: first_rooms
+description: "9x9: First Rooms — native alpha. First-person maze on the nine_by_nine_maze engine from The-Omniverse."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Engine stays in The-Omniverse — no copied engine code in this repo.
+  # Pinned to the main head verified Dec 12, 2026.
+  nine_by_nine_maze:
+    git:
+      url: https://github.com/kiroba/The-Omniverse.git
+      ref: 61e7829bf4f0395d75d20f8a50897d46d8c14235
+      path: packages/nine_by_nine_maze
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
